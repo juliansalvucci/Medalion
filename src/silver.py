@@ -410,10 +410,10 @@ def _bool(serie: pd.Series) -> pd.Series:
 
 
 class ControlDuplicados:
-    """Ids de viaje vistos entre lotes y entre anios (regla DUPLICADO global).
+    """Ids de viaje vistos entre lotes y entre años (regla DUPLICADO global).
 
-    Se usa un set de ids acumulado entre anios para garantizar la unicidad
-    de `id_viaje` entre anos sin cargar todo en memoria.
+    Se usa un set de ids acumulado entre años para garantizar la unicidad
+    de `id_viaje` entre años sin cargar todo en memoria.
     """
 
     def __init__(self) -> None:

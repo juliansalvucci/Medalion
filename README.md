@@ -5,7 +5,7 @@ Pipeline de datos de las bicicletas publicas de Buenos Aires
 tres capas de una arquitectura medallion:
 
 - **Bronze**: copia fiel de los archivos originales, sin limpieza (todo texto).
-- **Silver**: unico esquema canonico; conoce las diferencias entre anos, aplica
+- **Silver**: unico esquema canonico; conoce las diferencias entre años, aplica
   normalizacion, reglas de calidad y cuarentena.
 - **Gold**: modelo estrella (dimensiones + hechos) sin logica de limpieza.
 - **Reportes**: los 5 CSV de entrega, generados desde gold (el 5to usa
