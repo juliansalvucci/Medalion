@@ -164,15 +164,15 @@ ecobici-pipeline/
 Medido en una maquina Windows con **7,8 GB de RAM** (aprox. 2,2 GB libres al
 iniciar) y Python 3.11:
 
-| Etapa | Tiempo (corrida de referencia) | Salida aprox. |
+| Etapa | Tiempo (rango de 4 corridas medidas) | Salida aprox. |
 |---|---|---|
-| bronze | ~131 s | 416 MB (6 Parquet) |
-| silver | ~146 s | 324 MB (4 Parquet) |
-| gold | ~183 s | 139 MB (4 Parquet) |
-| reportes | ~13 s | 5 CSV |
-| **Total** | **~474 s (8 min)** | |
+| bronze | ~110–157 s | 416 MB (6 Parquet) |
+| silver | ~127–146 s | 324 MB (4 Parquet) |
+| gold | ~160–183 s | 139 MB (4 Parquet) |
+| reportes | ~8–13 s | 5 CSV |
+| **Total** | **~411–480 s (7–8 min)** | |
 
-(Bronze pasa de ~73 s a ~131 s porque ahora **relee cada archivo de origen**
+(Bronze pasa de ~73 s a ~110–157 s porque ahora **relee cada archivo de origen**
 para verificar contra él filas, columnas y tipos; sin esa verificación las
 corridas quedaban entre 356 y 445 s según el uso de la maquina.)
 

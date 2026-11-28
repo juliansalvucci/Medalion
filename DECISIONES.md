@@ -253,6 +253,15 @@ Tambien estan mapeados por si aparecen: `FEMENINO`→`F`, `MASCULINO`→`M`,
 27. **El reporte 3 redondea el promedio a 1 decimal** y suma viajes sin
     usuario con `DESCONOCIDO` en ambas dimensiones.
 
+**Nota sobre el reporte 1 (`viajes_por_mes`): 2019 no trae enero, por eso
+tiene 35 filas y no 36.** No es una pérdida en silver: el archivo de
+recorridos 2019 **empieza el 2019-02-09 14:11:47** (medido en bronze: **0
+filas** con fecha de enero) y la primera alta de usuarios es 2019-02-16. En
+silver el primer viaje válido de 2019 es 2019-02-17 15:12:24, porque los
+viajes del 9 al 16 de febrero cayeron en cuarentena (mínimo de cuarentena
+2019-02-09). Reparto del reporte 1: **12 meses de 2016 + 11 de 2019 + 12 de
+2024 = 35 filas** (2016 y 2024 sí traen los 12 meses).
+
 ### Ingenieria
 
 28. **`_fecha_ingesta` tiene un unico valor por ejecucion** (no por archivo)
